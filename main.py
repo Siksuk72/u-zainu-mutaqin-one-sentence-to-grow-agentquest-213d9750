@@ -23,3 +23,12 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# Why this grows both sides of the loop:
+# A streak badge rewards the check-in habit itself, so keeping the
+# daily loop alive is worth it. Making the badge giftable turns each
+# earned badge into a reason to bring a friend in: the recipient has
+# to check in to use it, which starts their own streak. So one
+# mechanic feeds both metrics -- check-ins create badges, and badges
+# recruit the next round of check-ins, which create more badges.
